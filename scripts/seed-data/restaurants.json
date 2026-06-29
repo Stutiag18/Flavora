@@ -1,0 +1,637 @@
+[
+  {
+    "name": "Tunday Kababi",
+    "slug": "tunday-kababi",
+    "city": "lucknow",
+    "neighborhood": "Chowk",
+    "address": "Naaz Cinema Road, Aminabad, Lucknow",
+    "location": { "lat": 26.8467, "lng": 80.9462 },
+    "cuisineType": ["Awadhi", "Mughlai", "Kebabs"],
+    "priceRange": "BUDGET",
+    "tags": ["Legendary", "Heritage", "Must Visit"],
+    "images": ["https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600"],
+    "dishes": [
+      { "name": "Tundey Kabab", "slug": "tundey-kabab", "description": "The legendary melt-in-mouth buffalo meat kabab with 160 spices, a secret recipe since 1905.", "category": "APPETIZER", "price": 120, "isVegetarian": false, "spiceLevel": "MEDIUM", "localName": "Tundey ke Kabab", "pronunciation": "tun-DAY kuh-BAAB" },
+      { "name": "Lucknowi Biryani", "slug": "lucknowi-biryani", "description": "Fragrant dum biryani slow-cooked with tender meat and aromatic spices in the pukka Awadhi style.", "category": "BIRYANI", "price": 200, "isVegetarian": false, "spiceLevel": "MEDIUM", "localName": "Biryani" },
+      { "name": "Roomali Roti", "slug": "roomali-roti", "description": "Paper-thin handkerchief bread, stretched over an inverted wok.", "category": "BREAD", "price": 30, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Galawati Kabab", "slug": "galawati-kabab", "description": "Ultra-soft minced meat kabab that literally melts on the tongue.", "category": "APPETIZER", "price": 150, "isVegetarian": false, "spiceLevel": "MEDIUM", "localName": "Galawati", "pronunciation": "guh-lah-WAH-tee" }
+    ]
+  },
+  {
+    "name": "Raheem's",
+    "slug": "raheems",
+    "city": "lucknow",
+    "neighborhood": "Chowk",
+    "address": "Chowk, Lucknow",
+    "location": { "lat": 26.8560, "lng": 80.9420 },
+    "cuisineType": ["Awadhi", "Mughlai", "Biryani"],
+    "priceRange": "BUDGET",
+    "tags": ["Heritage", "Authentic"],
+    "images": ["https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600"],
+    "dishes": [
+      { "name": "Nihari", "slug": "nihari", "description": "Slow-cooked overnight stew of tender meat with bone marrow and spices.", "category": "MAIN_COURSE", "price": 180, "isVegetarian": false, "spiceLevel": "HOT", "localName": "Nihari", "pronunciation": "nih-HAA-ree" },
+      { "name": "Kulcha Nihari", "slug": "kulcha-nihari", "description": "Signature combination of nihari with soft, fluffy kulcha bread.", "category": "MAIN_COURSE", "price": 200, "isVegetarian": false, "spiceLevel": "HOT" },
+      { "name": "Sheermal", "slug": "sheermal", "description": "Sweet saffron-flavored flatbread baked in a tandoor, a Lucknowi specialty.", "category": "BREAD", "price": 40, "isVegetarian": true, "spiceLevel": "MILD", "pronunciation": "SHEER-maal" }
+    ]
+  },
+  {
+    "name": "Idris Biryani",
+    "slug": "idris-biryani",
+    "city": "lucknow",
+    "neighborhood": "Aminabad",
+    "address": "Aminabad Market, Lucknow",
+    "location": { "lat": 26.8498, "lng": 80.9370 },
+    "cuisineType": ["Biryani", "Awadhi"],
+    "priceRange": "BUDGET",
+    "tags": ["Local Favorite", "Biryani Specialist"],
+    "images": ["https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600"],
+    "dishes": [
+      { "name": "Mutton Biryani", "slug": "mutton-biryani", "description": "Classic Lucknowi dum biryani with tender mutton pieces and fragrant rice.", "category": "BIRYANI", "price": 250, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Chicken Biryani", "slug": "chicken-biryani", "description": "Lighter version of the classic biryani with succulent chicken.", "category": "BIRYANI", "price": 180, "isVegetarian": false, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Royal Cafe",
+    "slug": "royal-cafe",
+    "city": "lucknow",
+    "neighborhood": "Hazratganj",
+    "address": "Hazratganj, Lucknow",
+    "location": { "lat": 26.8509, "lng": 80.9467 },
+    "cuisineType": ["Chaat", "Street Food"],
+    "priceRange": "BUDGET",
+    "tags": ["Famous", "Basket Chaat"],
+    "images": ["https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"],
+    "dishes": [
+      { "name": "Basket Chaat", "slug": "basket-chaat", "description": "Lucknow's iconic crispy potato basket filled with tangy chutneys, yogurt, and spiced chickpeas.", "category": "CHAAT", "price": 80, "isVegetarian": true, "spiceLevel": "MEDIUM", "localName": "Tokri Chaat", "pronunciation": "TOK-ree CHAAT" },
+      { "name": "Aloo Tikki", "slug": "aloo-tikki", "description": "Crispy potato patties served with tamarind and mint chutney.", "category": "CHAAT", "price": 60, "isVegetarian": true, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Prakash Ki Kulfi",
+    "slug": "prakash-ki-kulfi",
+    "city": "lucknow",
+    "neighborhood": "Aminabad",
+    "address": "Aminabad Road, Lucknow",
+    "location": { "lat": 26.8480, "lng": 80.9365 },
+    "cuisineType": ["Dessert", "Mithai"],
+    "priceRange": "BUDGET",
+    "tags": ["Dessert", "Heritage"],
+    "images": ["https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=600"],
+    "dishes": [
+      { "name": "Kulfi Faluda", "slug": "kulfi-faluda", "description": "Rich, dense milk kulfi served with sweet vermicelli and rose syrup.", "category": "DESSERT", "price": 80, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Malai Kulfi", "slug": "malai-kulfi", "description": "Pure cream kulfi with pistachios and cardamom.", "category": "DESSERT", "price": 60, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Karim's",
+    "slug": "karims",
+    "city": "delhi",
+    "neighborhood": "Old Delhi",
+    "address": "16, Gali Kababian, Jama Masjid, Delhi",
+    "location": { "lat": 28.6507, "lng": 77.2334 },
+    "cuisineType": ["Mughlai", "Kebabs", "North Indian"],
+    "priceRange": "MODERATE",
+    "tags": ["Legendary", "Since 1913", "Heritage"],
+    "images": ["https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600"],
+    "dishes": [
+      { "name": "Mutton Burra", "slug": "mutton-burra", "description": "Massive marinated mutton chops, chargrilled to perfection.", "category": "APPETIZER", "price": 350, "isVegetarian": false, "spiceLevel": "MEDIUM", "pronunciation": "BUR-rah" },
+      { "name": "Jahan Ara", "slug": "jahan-ara", "description": "Creamy chicken curry with cashew and cream, a royal Mughal recipe.", "category": "MAIN_COURSE", "price": 300, "isVegetarian": false, "spiceLevel": "MILD" },
+      { "name": "Seekh Kebab", "slug": "seekh-kebab", "description": "Minced meat skewers with herbs, grilled over charcoal.", "category": "APPETIZER", "price": 200, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Aloo Gosht", "slug": "aloo-gosht", "description": "Home-style mutton curry with potatoes in rich gravy.", "category": "MAIN_COURSE", "price": 280, "isVegetarian": false, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Paranthe Wali Gali",
+    "slug": "paranthe-wali-gali",
+    "city": "delhi",
+    "neighborhood": "Chandni Chowk",
+    "address": "Paranthe Wali Gali, Chandni Chowk, Delhi",
+    "location": { "lat": 28.6562, "lng": 77.2295 },
+    "cuisineType": ["Street Food", "North Indian"],
+    "priceRange": "BUDGET",
+    "tags": ["Historic", "Parantha Capital", "Must Visit"],
+    "images": ["https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"],
+    "dishes": [
+      { "name": "Stuffed Parantha Platter", "slug": "stuffed-parantha-platter", "description": "Assortment of deep-fried stuffed paranthas - potato, paneer, mixed veg.", "category": "BREAD", "price": 150, "isVegetarian": true, "spiceLevel": "MEDIUM" },
+      { "name": "Rabri Parantha", "slug": "rabri-parantha", "description": "Sweet parantha stuffed with thickened milk and nuts.", "category": "DESSERT", "price": 100, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Sita Ram Diwan Chand",
+    "slug": "sita-ram-diwan-chand",
+    "city": "delhi",
+    "neighborhood": "Paharganj",
+    "address": "2243, Rajguru Marg, Chuna Mandi, Paharganj",
+    "location": { "lat": 28.6419, "lng": 77.2113 },
+    "cuisineType": ["Street Food", "North Indian"],
+    "priceRange": "BUDGET",
+    "tags": ["Iconic", "Chole Bhature", "Queue Worthy"],
+    "images": ["https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=600"],
+    "dishes": [
+      { "name": "Chole Bhature", "slug": "chole-bhature", "description": "Delhi's most iconic breakfast - spiced chickpea curry with puffy fried bread.", "category": "MAIN_COURSE", "price": 80, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "CHO-lay bha-TOO-ray" }
+    ]
+  },
+  {
+    "name": "Moti Mahal",
+    "slug": "moti-mahal",
+    "city": "delhi",
+    "neighborhood": "Daryaganj",
+    "address": "3704, Netaji Subhash Marg, Daryaganj",
+    "location": { "lat": 28.6476, "lng": 77.2410 },
+    "cuisineType": ["North Indian", "Mughlai"],
+    "priceRange": "MODERATE",
+    "tags": ["Birthplace of Butter Chicken", "Historic"],
+    "images": ["https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600"],
+    "dishes": [
+      { "name": "Butter Chicken", "slug": "butter-chicken", "description": "The original recipe from 1947 - tandoori chicken in creamy tomato-butter gravy.", "category": "MAIN_COURSE", "price": 350, "isVegetarian": false, "spiceLevel": "MILD" },
+      { "name": "Dal Makhani", "slug": "dal-makhani", "description": "Black lentils slow-cooked overnight with butter and cream.", "category": "MAIN_COURSE", "price": 220, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Tandoori Chicken", "slug": "tandoori-chicken", "description": "Classic clay-oven roasted chicken marinated in yogurt and spices.", "category": "MAIN_COURSE", "price": 300, "isVegetarian": false, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Natraj Dahi Bhalle",
+    "slug": "natraj-dahi-bhalle",
+    "city": "delhi",
+    "neighborhood": "Chandni Chowk",
+    "address": "1396, Chandni Chowk, Delhi",
+    "location": { "lat": 28.6564, "lng": 77.2307 },
+    "cuisineType": ["Chaat", "Street Food"],
+    "priceRange": "BUDGET",
+    "tags": ["Famous Chaat", "Since 1940"],
+    "images": ["https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"],
+    "dishes": [
+      { "name": "Dahi Bhalle", "slug": "dahi-bhalle", "description": "Soft lentil dumplings in creamy yogurt with tamarind and mint chutneys.", "category": "CHAAT", "price": 70, "isVegetarian": true, "spiceLevel": "MILD", "pronunciation": "da-HEE BHUL-lay" },
+      { "name": "Aloo Tikki", "slug": "aloo-tikki-delhi", "description": "Crispy potato patties with chutneys and spiced water.", "category": "CHAAT", "price": 60, "isVegetarian": true, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Rawat Mishthan Bhandar",
+    "slug": "rawat-mishthan-bhandar",
+    "city": "jaipur",
+    "neighborhood": "Station Road",
+    "address": "Station Road, Jaipur",
+    "location": { "lat": 26.9184, "lng": 75.7878 },
+    "cuisineType": ["Rajasthani", "Street Food", "Mithai"],
+    "priceRange": "BUDGET",
+    "tags": ["Famous Kachori", "Must Visit", "Since 1953"],
+    "images": ["https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"],
+    "dishes": [
+      { "name": "Pyaaz Kachori", "slug": "pyaaz-kachori", "description": "Flaky deep-fried pastry stuffed with spiced onion filling. Jaipur's most famous snack.", "category": "SNACK", "price": 40, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "pyaaz ka-CHO-ree" },
+      { "name": "Mawa Kachori", "slug": "mawa-kachori", "description": "Sweet kachori stuffed with mawa (reduced milk) and nuts, drizzled with sugar syrup.", "category": "DESSERT", "price": 50, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "LMB (Laxmi Mishthan Bhandar)",
+    "slug": "lmb-jaipur",
+    "city": "jaipur",
+    "neighborhood": "Johari Bazaar",
+    "address": "Johari Bazaar, Jaipur",
+    "location": { "lat": 26.9225, "lng": 75.8234 },
+    "cuisineType": ["Rajasthani", "Mithai", "Thali"],
+    "priceRange": "MODERATE",
+    "tags": ["Heritage", "Since 1727", "Royal"],
+    "images": ["https://images.unsplash.com/photo-1567337710282-00832b415979?w=600"],
+    "dishes": [
+      { "name": "Rajasthani Thali", "slug": "rajasthani-thali", "description": "Grand unlimited thali with dal-baati, gatte ki sabzi, ker sangri, and sweets.", "category": "THALI", "price": 450, "isVegetarian": true, "spiceLevel": "MEDIUM" },
+      { "name": "Ghewar", "slug": "ghewar", "description": "Traditional disc-shaped sweet soaked in sugar syrup, topped with rabri.", "category": "DESSERT", "price": 120, "isVegetarian": true, "spiceLevel": "MILD", "seasonalTags": ["Monsoon", "Teej"], "pronunciation": "GHAY-war" },
+      { "name": "Dal Baati Churma", "slug": "dal-baati-churma", "description": "Baked wheat balls served with five lentil mix and sweet crumbled wheat.", "category": "MAIN_COURSE", "price": 200, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "DAAL BAA-tee CHOOR-maa" }
+    ]
+  },
+  {
+    "name": "Lassiwala",
+    "slug": "lassiwala-jaipur",
+    "city": "jaipur",
+    "neighborhood": "MI Road",
+    "address": "MI Road, Jaipur",
+    "location": { "lat": 26.9147, "lng": 75.8003 },
+    "cuisineType": ["Beverage"],
+    "priceRange": "BUDGET",
+    "tags": ["Iconic", "Single Item", "Clay Pot"],
+    "images": ["https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=600"],
+    "dishes": [
+      { "name": "Makhaniya Lassi", "slug": "makhaniya-lassi", "description": "Thick, creamy sweet lassi served in a clay pot, topped with malai. Only one item on the menu.", "category": "BEVERAGE", "price": 60, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Handi Restaurant",
+    "slug": "handi-restaurant",
+    "city": "jaipur",
+    "neighborhood": "MI Road",
+    "address": "MI Road, Jaipur",
+    "location": { "lat": 26.9155, "lng": 75.7989 },
+    "cuisineType": ["Rajasthani", "North Indian", "Mughlai"],
+    "priceRange": "MODERATE",
+    "tags": ["Laal Maas Specialist", "Popular"],
+    "images": ["https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600"],
+    "dishes": [
+      { "name": "Laal Maas", "slug": "laal-maas", "description": "Fiery red meat curry made with mathania chillies, a Rajput warrior dish.", "category": "MAIN_COURSE", "price": 350, "isVegetarian": false, "spiceLevel": "VERY_HOT", "pronunciation": "LAAL MAAS" },
+      { "name": "Safed Maas", "slug": "safed-maas", "description": "White meat curry with cashew and cream sauce, the royal counterpart to laal maas.", "category": "MAIN_COURSE", "price": 380, "isVegetarian": false, "spiceLevel": "MILD" },
+      { "name": "Ker Sangri", "slug": "ker-sangri", "description": "Rajasthani desert beans and berries cooked with spices — a unique local dish.", "category": "MAIN_COURSE", "price": 180, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "KER SUNG-ree" }
+    ]
+  },
+  {
+    "name": "Ashok Vada Pav",
+    "slug": "ashok-vada-pav",
+    "city": "mumbai",
+    "neighborhood": "Kirti College",
+    "address": "Kirti College, Dadar West, Mumbai",
+    "location": { "lat": 19.0260, "lng": 72.8424 },
+    "cuisineType": ["Street Food"],
+    "priceRange": "BUDGET",
+    "tags": ["Best Vada Pav", "Iconic"],
+    "images": ["https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600"],
+    "dishes": [
+      { "name": "Vada Pav", "slug": "vada-pav", "description": "Mumbai's quintessential street food — spiced potato fritter in a soft pav bun with chutneys.", "category": "STREET_FOOD", "price": 25, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "VAH-daa PAAV" }
+    ]
+  },
+  {
+    "name": "Sardar Refreshments",
+    "slug": "sardar-refreshments",
+    "city": "mumbai",
+    "neighborhood": "Tardeo",
+    "address": "167A, Tardeo Road, Mumbai",
+    "location": { "lat": 18.9710, "lng": 72.8120 },
+    "cuisineType": ["Street Food", "North Indian"],
+    "priceRange": "BUDGET",
+    "tags": ["Best Pav Bhaji", "Night Food"],
+    "images": ["https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600"],
+    "dishes": [
+      { "name": "Pav Bhaji", "slug": "pav-bhaji", "description": "Thick spiced vegetable mash served with butter-toasted pav bread.", "category": "STREET_FOOD", "price": 120, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "PAAV BHA-jee" },
+      { "name": "Masala Pav", "slug": "masala-pav", "description": "Pav bread stuffed with bhaji masala and grilled with butter.", "category": "STREET_FOOD", "price": 80, "isVegetarian": true, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Britannia & Co",
+    "slug": "britannia-and-co",
+    "city": "mumbai",
+    "neighborhood": "Fort",
+    "address": "Wakefield House, 16, Sprott Road, Ballard Estate",
+    "location": { "lat": 18.9350, "lng": 72.8423 },
+    "cuisineType": ["Parsi", "Irani"],
+    "priceRange": "MODERATE",
+    "tags": ["Heritage", "Since 1923", "Parsi Cuisine"],
+    "images": ["https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600"],
+    "dishes": [
+      { "name": "Berry Pulao", "slug": "berry-pulao", "description": "Signature Parsi rice dish with caramelized berries, saffron, and spiced meat.", "category": "BIRYANI", "price": 450, "isVegetarian": false, "spiceLevel": "MILD" },
+      { "name": "Sali Boti", "slug": "sali-boti", "description": "Parsi meat curry topped with crispy potato straws.", "category": "MAIN_COURSE", "price": 380, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Caramel Custard", "slug": "caramel-custard", "description": "Classic Irani cafe custard with caramel sauce.", "category": "DESSERT", "price": 100, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Bademiya",
+    "slug": "bademiya",
+    "city": "mumbai",
+    "neighborhood": "Colaba",
+    "address": "Tulloch Road, Behind Taj Mahal Hotel, Colaba",
+    "location": { "lat": 18.9220, "lng": 72.8350 },
+    "cuisineType": ["Kebabs", "Mughlai", "Street Food"],
+    "priceRange": "MODERATE",
+    "tags": ["Late Night", "Iconic Kebabs"],
+    "images": ["https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600"],
+    "dishes": [
+      { "name": "Chicken Seekh Kebab Roll", "slug": "chicken-seekh-roll", "description": "Chargrilled seekh kebab wrapped in roomali roti with chutney.", "category": "STREET_FOOD", "price": 180, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Keema Pav", "slug": "keema-pav", "description": "Spiced minced meat served with buttered pav — Mumbai's favorite comfort food.", "category": "MAIN_COURSE", "price": 200, "isVegetarian": false, "spiceLevel": "HOT" },
+      { "name": "Baida Roti", "slug": "baida-roti", "description": "Egg-stuffed roti, a unique Mumbai street food specialty.", "category": "STREET_FOOD", "price": 150, "isVegetarian": false, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Elco Pani Puri",
+    "slug": "elco-pani-puri",
+    "city": "mumbai",
+    "neighborhood": "Bandra",
+    "address": "Hill Road, Bandra West, Mumbai",
+    "location": { "lat": 19.0544, "lng": 72.8356 },
+    "cuisineType": ["Chaat", "Street Food"],
+    "priceRange": "BUDGET",
+    "tags": ["Best Pani Puri", "Bandra Institution"],
+    "images": ["https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"],
+    "dishes": [
+      { "name": "Pani Puri", "slug": "pani-puri", "description": "Crispy hollow puris filled with spiced water, potato, and chickpeas.", "category": "CHAAT", "price": 60, "isVegetarian": true, "spiceLevel": "MEDIUM", "localName": "Golgappa / Puchka" },
+      { "name": "Sev Puri", "slug": "sev-puri", "description": "Flat puris topped with potato, onion, chutneys, and crispy sev.", "category": "CHAAT", "price": 80, "isVegetarian": true, "spiceLevel": "MEDIUM" },
+      { "name": "Bhel Puri", "slug": "bhel-puri", "description": "Puffed rice mixed with vegetables, chutneys, and sev — Mumbai's signature snack.", "category": "CHAAT", "price": 70, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Blue Lassi",
+    "slug": "blue-lassi",
+    "city": "varanasi",
+    "neighborhood": "Kachori Gali",
+    "address": "Near Manikarnika Ghat, Varanasi",
+    "location": { "lat": 25.3109, "lng": 83.0097 },
+    "cuisineType": ["Beverage", "Dessert"],
+    "priceRange": "BUDGET",
+    "tags": ["World Famous", "Must Visit", "Clay Pot"],
+    "images": ["https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=600"],
+    "dishes": [
+      { "name": "Fruit Lassi", "slug": "fruit-lassi", "description": "Thick yogurt lassi loaded with fresh seasonal fruits in a clay cup.", "category": "BEVERAGE", "price": 80, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Saffron Lassi", "slug": "saffron-lassi", "description": "Rich lassi flavored with saffron, almonds, and topped with cream.", "category": "BEVERAGE", "price": 100, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Kashi Chaat Bhandar",
+    "slug": "kashi-chaat-bhandar",
+    "city": "varanasi",
+    "neighborhood": "Dashashwamedh",
+    "address": "Dashashwamedh Road, Varanasi",
+    "location": { "lat": 25.3042, "lng": 83.0106 },
+    "cuisineType": ["Chaat", "Street Food"],
+    "priceRange": "BUDGET",
+    "tags": ["Famous Chaat", "Authentic"],
+    "images": ["https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"],
+    "dishes": [
+      { "name": "Tamatar Chaat", "slug": "tamatar-chaat", "description": "Unique Banarasi tomato-based chaat with crispy bits and tamarind.", "category": "CHAAT", "price": 50, "isVegetarian": true, "spiceLevel": "MEDIUM", "localName": "Tamatar Chaat" },
+      { "name": "Chena Dahi Vada", "slug": "chena-dahi-vada", "description": "Soft paneer dumplings in yogurt with sweet and tangy chutneys.", "category": "CHAAT", "price": 60, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Palak Chaat", "slug": "palak-chaat", "description": "Crispy spinach leaves with yogurt and spiced toppings.", "category": "CHAAT", "price": 50, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Ram Bhandar",
+    "slug": "ram-bhandar",
+    "city": "varanasi",
+    "neighborhood": "Thatheri Bazaar",
+    "address": "Thatheri Bazaar, Varanasi",
+    "location": { "lat": 25.3100, "lng": 83.0050 },
+    "cuisineType": ["Street Food", "Breakfast"],
+    "priceRange": "BUDGET",
+    "tags": ["Breakfast Spot", "Kachori Famous"],
+    "images": ["https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"],
+    "dishes": [
+      { "name": "Kachori Sabzi", "slug": "kachori-sabzi", "description": "Flaky deep-fried kachori with spicy potato curry — the classic Banarasi breakfast.", "category": "SNACK", "price": 40, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "ka-CHO-ree sub-ZEE" },
+      { "name": "Jalebi", "slug": "jalebi-varanasi", "description": "Crispy spiral sweet soaked in saffron sugar syrup, served hot.", "category": "DESSERT", "price": 30, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Baati Chokha",
+    "slug": "baati-chokha-varanasi",
+    "city": "varanasi",
+    "neighborhood": "Lanka",
+    "address": "Lanka, Near BHU, Varanasi",
+    "location": { "lat": 25.2677, "lng": 82.9913 },
+    "cuisineType": ["North Indian", "Rajasthani"],
+    "priceRange": "BUDGET",
+    "tags": ["Authentic", "Student Favorite"],
+    "images": ["https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600"],
+    "dishes": [
+      { "name": "Litti Chokha", "slug": "litti-chokha", "description": "Roasted wheat balls stuffed with sattu, served with mashed veggies (eggplant, tomato).", "category": "MAIN_COURSE", "price": 100, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "LIT-tee CHO-kha" },
+      { "name": "Banarasi Thali", "slug": "banarasi-thali", "description": "Complete vegetarian thali with local specialties.", "category": "THALI", "price": 180, "isVegetarian": true, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Vidyarthi Bhavan",
+    "slug": "vidyarthi-bhavan",
+    "city": "bangalore",
+    "neighborhood": "Basavanagudi",
+    "address": "32, Gandhi Bazaar Main Road, Basavanagudi, Bangalore",
+    "location": { "lat": 12.9433, "lng": 77.5679 },
+    "cuisineType": ["South Indian"],
+    "priceRange": "BUDGET",
+    "tags": ["Heritage", "Legendary", "Must Visit"],
+    "images": ["https://images.unsplash.com/photo-1630383249896-424e482df921?w=600"],
+    "dishes": [
+      { "name": "Masala Dosa", "slug": "masala-dosa-vidyarthi", "description": "Iconic crispy golden dosa with a generous potato filling, cooked in pure ghee since 1943.", "category": "MAIN_COURSE", "price": 95, "isVegetarian": true, "spiceLevel": "MEDIUM", "localName": "Masale Dose" },
+      { "name": "Khara Bath", "slug": "khara-bath", "description": "Savory semolina dish tempered with mustard seeds, cashews, and curry leaves.", "category": "MAIN_COURSE", "price": 60, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "KHA-ra BAATH" },
+      { "name": "Kesari Bath", "slug": "kesari-bath", "description": "Sweet saffron-flavored semolina pudding with ghee and cashews.", "category": "DESSERT", "price": 55, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Filter Coffee", "slug": "filter-coffee-vidyarthi", "description": "Strong South Indian filter coffee served in a traditional stainless steel tumbler.", "category": "BEVERAGE", "price": 30, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "CTR (Central Tiffin Room)",
+    "slug": "ctr-central-tiffin-room",
+    "city": "bangalore",
+    "neighborhood": "Malleshwaram",
+    "address": "7th Cross, Malleshwaram, Bangalore",
+    "location": { "lat": 13.0035, "lng": 77.5647 },
+    "cuisineType": ["South Indian"],
+    "priceRange": "BUDGET",
+    "tags": ["Iconic", "Heritage", "Dosa Specialist"],
+    "images": ["https://images.unsplash.com/photo-1668236543090-82eb5eace7e2?w=600"],
+    "dishes": [
+      { "name": "Benne Masala Dosa", "slug": "benne-masala-dosa", "description": "Crispy butter-roasted dosa with spiced potato filling — CTR's signature since 1920.", "category": "MAIN_COURSE", "price": 110, "isVegetarian": true, "spiceLevel": "MEDIUM", "localName": "Benne Dose", "pronunciation": "BEN-neh DOH-seh" },
+      { "name": "Paddu", "slug": "paddu", "description": "Crispy dosa batter dumplings cooked in a special pan with ghee.", "category": "SNACK", "price": 70, "isVegetarian": true, "spiceLevel": "MILD", "pronunciation": "PAD-doo" },
+      { "name": "Rava Idli", "slug": "rava-idli", "description": "Soft semolina idli with cashews and curry leaves, served with chutney.", "category": "MAIN_COURSE", "price": 65, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Shivaji Military Hotel",
+    "slug": "shivaji-military-hotel",
+    "city": "bangalore",
+    "neighborhood": "Jayanagar",
+    "address": "Jayanagar 4th Block, Bangalore",
+    "location": { "lat": 12.9279, "lng": 77.5937 },
+    "cuisineType": ["North Indian", "Kebabs"],
+    "priceRange": "MODERATE",
+    "tags": ["Non-Veg Specialist", "Local Favorite"],
+    "images": ["https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"],
+    "dishes": [
+      { "name": "Ragi Mudde with Mutton", "slug": "ragi-mudde-mutton", "description": "Traditional ragi (finger millet) ball served with spicy mutton curry — a Karnataka staple.", "category": "MAIN_COURSE", "price": 200, "isVegetarian": false, "spiceLevel": "HOT", "localName": "Ragi Mudde", "pronunciation": "RAH-gee MUD-deh" },
+      { "name": "Mutton Donne Biryani", "slug": "mutton-donne-biryani", "description": "Bangalore-style biryani served in a donne (leaf cup) with spiced meat and fragrant rice.", "category": "BIRYANI", "price": 250, "isVegetarian": false, "spiceLevel": "HOT", "localName": "Donne Biryani" },
+      { "name": "Chicken Kebab", "slug": "chicken-kebab-blr", "description": "Charcoal-grilled chicken kebabs with South Indian spice marinade.", "category": "APPETIZER", "price": 180, "isVegetarian": false, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Mavalli Tiffin Rooms (MTR)",
+    "slug": "mtr-mavalli-tiffin-rooms",
+    "city": "bangalore",
+    "neighborhood": "Lalbagh",
+    "address": "14, Lalbagh Road, Bangalore",
+    "location": { "lat": 12.9516, "lng": 77.5845 },
+    "cuisineType": ["South Indian", "Mithai"],
+    "priceRange": "MODERATE",
+    "tags": ["Heritage", "Institution", "Vegetarian"],
+    "images": ["https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600"],
+    "dishes": [
+      { "name": "Rava Idli", "slug": "rava-idli-mtr", "description": "MTR invented the Rava Idli during WWII rice shortage — fluffy semolina idli with nuts.", "category": "MAIN_COURSE", "price": 80, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Bisi Bele Bath", "slug": "bisi-bele-bath", "description": "Karnataka's signature spiced lentil-rice dish with vegetables, topped with ghee.", "category": "MAIN_COURSE", "price": 120, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "BIH-see BEH-leh BAATH" },
+      { "name": "Mysore Pak", "slug": "mysore-pak-mtr", "description": "Rich, melt-in-mouth sweet made from besan, ghee, and sugar — MTR's legendary recipe.", "category": "DESSERT", "price": 60, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Filter Coffee", "slug": "filter-coffee-mtr", "description": "Perfectly brewed Mysore coffee with chicory, served frothy in a davara-tumbler.", "category": "BEVERAGE", "price": 40, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "VV Puram Dosa Camp",
+    "slug": "vv-puram-dosa-camp",
+    "city": "bangalore",
+    "neighborhood": "VV Puram",
+    "address": "VV Puram Food Street, Bangalore",
+    "location": { "lat": 12.9480, "lng": 77.5720 },
+    "cuisineType": ["South Indian", "Street Food"],
+    "priceRange": "BUDGET",
+    "tags": ["Street Food", "Variety Dosa"],
+    "images": ["https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?w=600"],
+    "dishes": [
+      { "name": "Set Dosa", "slug": "set-dosa", "description": "Soft, spongy dosas served in sets of three with coconut chutney and sambar.", "category": "MAIN_COURSE", "price": 80, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Churumuri", "slug": "churumuri", "description": "Puffed rice snack tossed with onion, tomato, spices, and raw mango — Bangalore's street chaat.", "category": "CHAAT", "price": 40, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "CHOO-roo-moo-ree" },
+      { "name": "Holige", "slug": "holige", "description": "Sweet flatbread stuffed with jaggery-coconut or dal filling, served with ghee.", "category": "DESSERT", "price": 50, "isVegetarian": true, "spiceLevel": "MILD", "localName": "Obbattu", "pronunciation": "HO-li-geh" }
+    ]
+  },
+  {
+    "name": "Panchhi Petha",
+    "slug": "panchhi-petha",
+    "city": "agra",
+    "neighborhood": "Sadar Bazaar",
+    "address": "Hari Parbat Crossing, Sadar Bazaar, Agra",
+    "location": { "lat": 27.1876, "lng": 78.0171 },
+    "cuisineType": ["Mithai", "Dessert"],
+    "priceRange": "BUDGET",
+    "tags": ["Heritage", "Iconic", "Petha Specialist"],
+    "images": ["https://images.unsplash.com/photo-1606312619070-d48b4c652e52?w=600"],
+    "dishes": [
+      { "name": "Angoori Petha", "slug": "angoori-petha", "description": "Grape-sized translucent petha balls soaked in sugar syrup — Agra's most famous sweet.", "category": "DESSERT", "price": 400, "isVegetarian": true, "spiceLevel": "MILD", "pronunciation": "an-GOO-ree PEH-tha" },
+      { "name": "Paan Petha", "slug": "paan-petha", "description": "Petha infused with betel leaf flavor — a modern twist on the classic.", "category": "DESSERT", "price": 450, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Dry Petha", "slug": "dry-petha", "description": "Traditional dry crystallized ash gourd sweet, the original Agra petha.", "category": "DESSERT", "price": 350, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Deviram Sweets",
+    "slug": "deviram-sweets",
+    "city": "agra",
+    "neighborhood": "Tajganj",
+    "address": "Near Taj Mahal South Gate, Agra",
+    "location": { "lat": 27.1631, "lng": 78.0430 },
+    "cuisineType": ["Mithai", "Street Food"],
+    "priceRange": "BUDGET",
+    "tags": ["Heritage", "Since 1912"],
+    "images": ["https://images.unsplash.com/photo-1589249095397-16e3cd18e08c?w=600"],
+    "dishes": [
+      { "name": "Jalebi", "slug": "jalebi-deviram", "description": "Crispy golden jalebis freshly fried and soaked in sugar syrup — served hot since 1912.", "category": "DESSERT", "price": 80, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Bedai Aloo", "slug": "bedai-aloo", "description": "Flaky deep-fried bread stuffed with spiced lentils, served with spicy potato curry.", "category": "MAIN_COURSE", "price": 60, "isVegetarian": true, "spiceLevel": "MEDIUM", "pronunciation": "beh-DAI aa-LOO" },
+      { "name": "Rabri", "slug": "rabri-deviram", "description": "Thick, layered sweetened milk dessert slow-cooked for hours.", "category": "DESSERT", "price": 100, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Pinch of Spice",
+    "slug": "pinch-of-spice-agra",
+    "city": "agra",
+    "neighborhood": "Fatehabad Road",
+    "address": "Fatehabad Road, Agra",
+    "location": { "lat": 27.1603, "lng": 78.0280 },
+    "cuisineType": ["Mughlai", "North Indian"],
+    "priceRange": "MODERATE",
+    "tags": ["Popular", "Family Friendly"],
+    "images": ["https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600"],
+    "dishes": [
+      { "name": "Mughlai Parantha", "slug": "mughlai-parantha-agra", "description": "Rich egg-stuffed paratha with keema, a legacy dish from Mughal royal kitchens.", "category": "MAIN_COURSE", "price": 180, "isVegetarian": false, "spiceLevel": "MEDIUM", "pronunciation": "mugh-LAI pa-RAAN-tha" },
+      { "name": "Tandoori Chicken", "slug": "tandoori-chicken-agra", "description": "Smoky clay-oven roasted chicken marinated in yogurt and spices.", "category": "MAIN_COURSE", "price": 350, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Dal Moth", "slug": "dal-moth", "description": "Agra's signature spicy crunchy lentil snack mix with tangy flavors.", "category": "SNACK", "price": 120, "isVegetarian": true, "spiceLevel": "HOT", "pronunciation": "DAAL MOHTH" }
+    ]
+  },
+  {
+    "name": "Mama Chicken",
+    "slug": "mama-chicken-agra",
+    "city": "agra",
+    "neighborhood": "Kinari Bazaar",
+    "address": "Kinari Bazaar, Near Jama Masjid, Agra",
+    "location": { "lat": 27.1785, "lng": 78.0234 },
+    "cuisineType": ["Mughlai", "Kebabs"],
+    "priceRange": "BUDGET",
+    "tags": ["Local Favorite", "Non-Veg Specialist"],
+    "images": ["https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600"],
+    "dishes": [
+      { "name": "Chicken Tikka", "slug": "chicken-tikka-agra", "description": "Juicy boneless chicken pieces marinated and grilled in tandoor.", "category": "APPETIZER", "price": 200, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Seekh Kebab", "slug": "seekh-kebab-agra", "description": "Minced mutton kebabs on skewers grilled over charcoal.", "category": "APPETIZER", "price": 220, "isVegetarian": false, "spiceLevel": "HOT" },
+      { "name": "Chicken Biryani", "slug": "chicken-biryani-agra", "description": "Fragrant rice layered with spiced chicken, slow-cooked dum style.", "category": "BIRYANI", "price": 200, "isVegetarian": false, "spiceLevel": "MEDIUM" }
+    ]
+  },
+  {
+    "name": "Chai Walli Gali",
+    "slug": "chai-walli-gali",
+    "city": "agra",
+    "neighborhood": "Sadar Bazaar",
+    "address": "Sadar Bazaar, Agra",
+    "location": { "lat": 27.1880, "lng": 78.0165 },
+    "cuisineType": ["Street Food", "Chaat"],
+    "priceRange": "BUDGET",
+    "tags": ["Street Food", "Chaat"],
+    "images": ["https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"],
+    "dishes": [
+      { "name": "Aloo Tikki Chaat", "slug": "aloo-tikki-chaat-agra", "description": "Crispy potato patties topped with yogurt, chutneys, and crunchy sev.", "category": "CHAAT", "price": 50, "isVegetarian": true, "spiceLevel": "MEDIUM" },
+      { "name": "Gol Gappe", "slug": "gol-gappe-agra", "description": "Crispy hollow puris filled with tangy mint water and spiced chickpeas.", "category": "CHAAT", "price": 40, "isVegetarian": true, "spiceLevel": "HOT", "localName": "Pani Puri" },
+      { "name": "Masala Chai", "slug": "masala-chai-agra", "description": "Strong spiced tea brewed with cardamom, ginger, and milk in a clay cup.", "category": "BEVERAGE", "price": 20, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Paradise Biryani",
+    "slug": "paradise-biryani",
+    "city": "hyderabad",
+    "neighborhood": "Secunderabad",
+    "address": "MG Road, Secunderabad, Hyderabad",
+    "location": { "lat": 17.4399, "lng": 78.4983 },
+    "cuisineType": ["Biryani", "Mughlai"],
+    "priceRange": "MODERATE",
+    "tags": ["Legendary", "Biryani King", "Must Visit"],
+    "images": ["https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600"],
+    "dishes": [
+      { "name": "Hyderabadi Mutton Biryani", "slug": "hyd-mutton-biryani", "description": "The iconic Hyderabadi dum biryani — basmati rice layered with tender mutton, slow-cooked to perfection.", "category": "BIRYANI", "price": 350, "isVegetarian": false, "spiceLevel": "MEDIUM", "localName": "Mutton Biryani" },
+      { "name": "Chicken Biryani", "slug": "chicken-biryani-paradise", "description": "Aromatic chicken biryani with Paradise's signature spice blend since 1953.", "category": "BIRYANI", "price": 280, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Mirchi Ka Salan", "slug": "mirchi-ka-salan", "description": "Tangy peanut-sesame gravy with green chillies — the essential biryani accompaniment.", "category": "MAIN_COURSE", "price": 150, "isVegetarian": true, "spiceLevel": "HOT", "pronunciation": "MIR-chee ka sa-LAAN" },
+      { "name": "Double Ka Meetha", "slug": "double-ka-meetha", "description": "Hyderabadi bread pudding soaked in sweet saffron milk with dry fruits.", "category": "DESSERT", "price": 120, "isVegetarian": true, "spiceLevel": "MILD", "pronunciation": "DUB-ul ka MEE-tha" }
+    ]
+  },
+  {
+    "name": "Cafe Bahar",
+    "slug": "cafe-bahar",
+    "city": "hyderabad",
+    "neighborhood": "Basheer Bagh",
+    "address": "Basheer Bagh, Hyderabad",
+    "location": { "lat": 17.4000, "lng": 78.4737 },
+    "cuisineType": ["Biryani", "Mughlai", "Kebabs"],
+    "priceRange": "MODERATE",
+    "tags": ["Local Favorite", "Late Night"],
+    "images": ["https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"],
+    "dishes": [
+      { "name": "Special Biryani", "slug": "special-biryani-bahar", "description": "Cafe Bahar's house-special biryani with extra meat and saffron-scented rice.", "category": "BIRYANI", "price": 300, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Osmania Biscuit", "slug": "osmania-biscuit", "description": "Iconic crumbly sweet-salt biscuit from the Nizam era, perfect with Irani chai.", "category": "SNACK", "price": 40, "isVegetarian": true, "spiceLevel": "MILD", "pronunciation": "os-MAA-nia" },
+      { "name": "Irani Chai", "slug": "irani-chai", "description": "Creamy milky tea brewed the Irani way — thick, sweet, and comforting.", "category": "BEVERAGE", "price": 30, "isVegetarian": true, "spiceLevel": "MILD" }
+    ]
+  },
+  {
+    "name": "Shah Ghouse",
+    "slug": "shah-ghouse",
+    "city": "hyderabad",
+    "neighborhood": "Tolichowki",
+    "address": "Tolichowki, Hyderabad",
+    "location": { "lat": 17.3950, "lng": 78.4210 },
+    "cuisineType": ["Biryani", "Mughlai"],
+    "priceRange": "MODERATE",
+    "tags": ["Best Haleem", "Night Crowd"],
+    "images": ["https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=600"],
+    "dishes": [
+      { "name": "Haleem", "slug": "haleem-shah-ghouse", "description": "Slow-cooked meat and wheat porridge — Hyderabad's iconic Ramadan dish, served year-round here.", "category": "MAIN_COURSE", "price": 250, "isVegetarian": false, "spiceLevel": "MEDIUM", "pronunciation": "ha-LEEM" },
+      { "name": "Paya Shorba", "slug": "paya-shorba", "description": "Rich trotters soup slow-cooked overnight with aromatic spices.", "category": "MAIN_COURSE", "price": 200, "isVegetarian": false, "spiceLevel": "HOT", "pronunciation": "PAI-ya SHORE-ba" },
+      { "name": "Lukhmi", "slug": "lukhmi", "description": "Crispy puff pastry squares stuffed with spiced keema — Hyderabadi samosa.", "category": "SNACK", "price": 80, "isVegetarian": false, "spiceLevel": "MEDIUM", "pronunciation": "LUKH-mee" }
+    ]
+  },
+  {
+    "name": "Nimrah Cafe",
+    "slug": "nimrah-cafe",
+    "city": "hyderabad",
+    "neighborhood": "Charminar",
+    "address": "Opposite Charminar, Hyderabad",
+    "location": { "lat": 17.3616, "lng": 78.4747 },
+    "cuisineType": ["Café", "Street Food"],
+    "priceRange": "BUDGET",
+    "tags": ["Iconic", "Irani Cafe", "Heritage"],
+    "images": ["https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600"],
+    "dishes": [
+      { "name": "Irani Chai with Osmania Biscuit", "slug": "irani-chai-osmania", "description": "The quintessential Hyderabadi combo — thick Irani tea with crumbly salted-sweet biscuit.", "category": "BEVERAGE", "price": 50, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Bun Maska", "slug": "bun-maska", "description": "Soft buttered bun, a classic Irani cafe staple to pair with chai.", "category": "SNACK", "price": 40, "isVegetarian": true, "spiceLevel": "MILD" },
+      { "name": "Nihari", "slug": "nihari-nimrah", "description": "Slow-cooked spiced meat stew, a breakfast tradition at Irani cafes.", "category": "MAIN_COURSE", "price": 180, "isVegetarian": false, "spiceLevel": "HOT" }
+    ]
+  },
+  {
+    "name": "Bawarchi",
+    "slug": "bawarchi-hyderabad",
+    "city": "hyderabad",
+    "neighborhood": "RTC X Roads",
+    "address": "RTC X Roads, Hyderabad",
+    "location": { "lat": 17.4062, "lng": 78.4891 },
+    "cuisineType": ["Biryani", "Mughlai"],
+    "priceRange": "BUDGET",
+    "tags": ["Biryani Legend", "Value for Money"],
+    "images": ["https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600"],
+    "dishes": [
+      { "name": "Special Mutton Biryani", "slug": "mutton-biryani-bawarchi", "description": "Generous portions of spiced mutton biryani that feeds the masses daily.", "category": "BIRYANI", "price": 280, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Kebab Platter", "slug": "kebab-platter-bawarchi", "description": "Assorted grilled kebabs — seekh, tikka, and tandoori — served with mint chutney.", "category": "APPETIZER", "price": 320, "isVegetarian": false, "spiceLevel": "MEDIUM" },
+      { "name": "Qubani Ka Meetha", "slug": "qubani-ka-meetha", "description": "Royal Hyderabadi dessert of stewed dried apricots with cream.", "category": "DESSERT", "price": 100, "isVegetarian": true, "spiceLevel": "MILD", "pronunciation": "ku-BAA-nee ka MEE-tha" }
+    ]
+  }
+]

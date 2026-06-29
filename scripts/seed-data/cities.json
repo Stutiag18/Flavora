@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Lucknow",
+    "slug": "lucknow",
+    "state": "Uttar Pradesh",
+    "description": "The city of Nawabs, Lucknow is renowned for its refined Awadhi cuisine featuring slow-cooked kebabs, aromatic biryanis, and melt-in-your-mouth tundey kababs. From the bustling lanes of Aminabad to the royal kitchens of Chowk, every bite tells a story of centuries-old culinary tradition.",
+    "heroImage": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=1200",
+    "thumbnail": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600",
+    "cheatsheet": {
+      "mustTryDishes": ["Tundey Kabab", "Lucknowi Biryani", "Basket Chaat", "Makhan Malai", "Sheermal", "Galawati Kabab", "Kulfi Faluda", "Nimish"],
+      "foodStreets": [
+        {
+          "name": "Aminabad",
+          "description": "One of the oldest markets in Lucknow, packed with legendary food stalls and shops.",
+          "famousFor": ["Basket Chaat", "Makhan Malai", "Kulfi", "Rabri"]
+        },
+        {
+          "name": "Chowk",
+          "description": "The heart of old Lucknow where you'll find the most authentic Awadhi street food.",
+          "famousFor": ["Tundey Kabab", "Biryani", "Nihari", "Sheermal"]
+        },
+        {
+          "name": "Hazratganj",
+          "description": "The modern food hub with a mix of traditional and contemporary dining.",
+          "famousFor": ["Royal Cafe", "Sharma Tea", "British Bakery"]
+        }
+      ],
+      "tips": [
+        "Visit Chowk early in the morning for the freshest nihari and naan",
+        "Makhan Malai (milk foam dessert) is seasonal — only available November to February",
+        "Tundey Kabab shops get crowded after 7 PM; go early for shorter queues",
+        "Ask for 'ulta tawa paratha' — a flipped griddle technique unique to Lucknow",
+        "Try 'paan' after meals — Lucknow has its own betel leaf tradition"
+      ]
+    }
+  },
+  {
+    "name": "Delhi",
+    "slug": "delhi",
+    "state": "Delhi",
+    "description": "Delhi's food scene is a magnificent tapestry woven from Mughlai grandeur, Punjabi heartiness, and street food genius. From Chandni Chowk's 400-year-old paranthas to modern fine dining, Delhi feeds every craving at every budget.",
+    "heroImage": "https://images.unsplash.com/photo-1597040663342-45b6ba68c88c?w=1200",
+    "thumbnail": "https://images.unsplash.com/photo-1597040663342-45b6ba68c88c?w=600",
+    "cheatsheet": {
+      "mustTryDishes": ["Chole Bhature", "Butter Chicken", "Paranthe", "Dahi Bhalle", "Chaat", "Nihari", "Jalebi", "Momos"],
+      "foodStreets": [
+        {
+          "name": "Chandni Chowk",
+          "description": "India's most famous food street, operating since the Mughal era.",
+          "famousFor": ["Paranthe Wali Gali", "Jalebi", "Daulat ki Chaat", "Chole Bhature"]
+        },
+        {
+          "name": "Karim's Lane (Jama Masjid)",
+          "description": "The legendary lane behind Jama Masjid known for Mughlai cuisine.",
+          "famousFor": ["Mutton Burra", "Nihari", "Seekh Kebab", "Kheer"]
+        },
+        {
+          "name": "CR Park",
+          "description": "Delhi's Bengali colony, a haven for fish lovers and sweet tooth.",
+          "famousFor": ["Fish Fry", "Momos", "Rosogolla", "Phuchka"]
+        }
+      ],
+      "tips": [
+        "Chandni Chowk is best visited on weekday mornings to avoid massive crowds",
+        "Daulat ki Chaat is only available in winter months (Nov-Feb)",
+        "Old Delhi restaurants close early — plan dinner before 9 PM",
+        "Auto-rickshaws are the best way to navigate Old Delhi's narrow lanes",
+        "Many legendary shops don't accept cards — carry cash in Old Delhi"
+      ]
+    }
+  },
+  {
+    "name": "Jaipur",
+    "slug": "jaipur",
+    "state": "Rajasthan",
+    "description": "Jaipur's cuisine is a celebration of desert ingenuity — dal-baati-churma, ghewar, pyaaz kachori, and rich laal maas showcase how Rajasthan turned scarcity into spectacular flavors. Every meal here is a royal affair.",
+    "heroImage": "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1200",
+    "thumbnail": "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600",
+    "cheatsheet": {
+      "mustTryDishes": ["Dal Baati Churma", "Laal Maas", "Pyaaz Kachori", "Ghewar", "Mawa Kachori", "Mirchi Vada", "Ker Sangri"],
+      "foodStreets": [
+        {
+          "name": "Johari Bazaar",
+          "description": "Famous market street with iconic sweet shops and namkeen stores.",
+          "famousFor": ["Ghewar", "Pyaaz Kachori", "Lassi", "Chaat"]
+        },
+        {
+          "name": "MI Road",
+          "description": "The main commercial street with a mix of old and new eateries.",
+          "famousFor": ["LMB Sweets", "Indian Coffee House", "Rawat Kachori"]
+        },
+        {
+          "name": "Chaura Rasta",
+          "description": "Traditional market area known for authentic Rajasthani food.",
+          "famousFor": ["Dal Baati", "Kachori", "Samosa", "Lassi"]
+        }
+      ],
+      "tips": [
+        "Rawat Mishthan Bhandar's pyaaz kachori sells out by noon — go early",
+        "Ghewar is a seasonal sweet available primarily during monsoon (Teej festival)",
+        "Lassiwala on MI Road closes by 4 PM and serves only one item — thick lassi in clay pots",
+        "Rajasthani thali restaurants serve unlimited food — pace yourself",
+        "Try 'mawa kachori' with a cup of masala chai for the perfect evening snack"
+      ]
+    }
+  },
+  {
+    "name": "Mumbai",
+    "slug": "mumbai",
+    "state": "Maharashtra",
+    "description": "Mumbai's food scene is as dynamic as the city itself. From the iconic vada pav to elaborate Maharashtrian thalis, from Irani cafes to seafood shacks, Mumbai serves food that's fast, flavorful, and unforgettable.",
+    "heroImage": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=1200",
+    "thumbnail": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=600",
+    "cheatsheet": {
+      "mustTryDishes": ["Vada Pav", "Pav Bhaji", "Misal Pav", "Bombay Sandwich", "Bhel Puri", "Keema Pav", "Bombil Fry", "Cutting Chai"],
+      "foodStreets": [
+        {
+          "name": "Mohammad Ali Road",
+          "description": "The undisputed king of Mumbai street food, especially during Ramadan.",
+          "famousFor": ["Kebabs", "Malpua", "Nalli Nihari", "Phirni"]
+        },
+        {
+          "name": "Juhu Beach",
+          "description": "Mumbai's most famous beach food strip.",
+          "famousFor": ["Pav Bhaji", "Bhel Puri", "Sev Puri", "Gola"]
+        },
+        {
+          "name": "Khau Galli (Ghatkopar)",
+          "description": "Dedicated food lane with hundreds of stalls offering every cuisine.",
+          "famousFor": ["Dosa", "Frankie", "Chinese", "South Indian"]
+        }
+      ],
+      "tips": [
+        "Mohammad Ali Road during Ramadan (iftaar time) is a once-in-a-lifetime food experience",
+        "Best vada pav is from small roadside stalls, not chains",
+        "Irani cafes are disappearing fast — visit Kyani & Co or Yazdani Bakery while you can",
+        "Local trains are the fastest way to hop between food spots across the city",
+        "Try the tapri (roadside) cutting chai — it's an essential Mumbai experience"
+      ]
+    }
+  },
+  {
+    "name": "Varanasi",
+    "slug": "varanasi",
+    "state": "Uttar Pradesh",
+    "description": "Varanasi's food is deeply tied to its spiritual heritage. The city offers incredible vegetarian cuisine — from kachori-sabzi breakfasts to creamy lassi and the famous Banarasi paan. Every ghat has a food story waiting to be tasted.",
+    "heroImage": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1200",
+    "thumbnail": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=600",
+    "cheatsheet": {
+      "mustTryDishes": ["Kachori Sabzi", "Banarasi Lassi", "Tamatar Chaat", "Malaiyo", "Thandai", "Litti Chokha", "Banarasi Paan", "Chena Dahi Vada"],
+      "foodStreets": [
+        {
+          "name": "Vishwanath Gali",
+          "description": "The lane leading to Kashi Vishwanath temple, lined with food shops.",
+          "famousFor": ["Lassi", "Thandai", "Chaat", "Sweets"]
+        },
+        {
+          "name": "Dashashwamedh Ghat Area",
+          "description": "The main ghat area with traditional Banarasi breakfast spots.",
+          "famousFor": ["Kachori Sabzi", "Jalebi", "Rabri", "Chai"]
+        },
+        {
+          "name": "Lanka",
+          "description": "Near BHU, a hub for students and budget-friendly diverse food.",
+          "famousFor": ["Chaat", "South Indian", "Momos", "Lassi"]
+        }
+      ],
+      "tips": [
+        "Blue Lassi shop near Manikarnika Ghat serves legendary thick lassi in clay cups",
+        "Malaiyo (milk foam sweet) is only available in winter mornings",
+        "Kachori sabzi for breakfast is a daily ritual — any local shop near ghats will be good",
+        "Varanasi is primarily vegetarian; most iconic dishes are meat-free",
+        "Thandai comes in 'special' (with bhang) and regular — ask before ordering"
+      ]
+    }
+  },
+  {
+    "name": "Bangalore",
+    "slug": "bangalore",
+    "state": "Karnataka",
+    "description": "Bangalore's food scene blends traditional South Indian flavors with a thriving modern cafe culture. From crispy dosas and filter coffee in darshinis to craft beer breweries and global cuisines, the city feeds its tech-savvy crowd with both heritage and innovation.",
+    "heroImage": "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=1200",
+    "thumbnail": "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=600",
+    "cheatsheet": {
+      "mustTryDishes": ["Masala Dosa", "Bisi Bele Bath", "Filter Coffee", "Mangalore Buns", "Ragi Mudde", "Churumuri", "Mysore Pak", "Akki Roti"],
+      "foodStreets": [
+        {
+          "name": "VV Puram Food Street",
+          "description": "Bangalore's most famous food street with over 20 stalls offering Karnataka specialties.",
+          "famousFor": ["Dosa", "Holige", "Churumuri", "Congress Kadlekai"]
+        },
+        {
+          "name": "Commercial Street",
+          "description": "Busy shopping area with iconic eateries and juice stalls.",
+          "famousFor": ["Shivaji Military Hotel", "CTR Dosa", "Fresh Juices", "Chaat"]
+        },
+        {
+          "name": "Malleshwaram",
+          "description": "Old Bangalore neighborhood with heritage restaurants and filter coffee joints.",
+          "famousFor": ["CTR Butter Dosa", "Veena Stores Idli", "Janatha Hotel", "Filter Coffee"]
+        }
+      ],
+      "tips": [
+        "CTR (Central Tiffin Room) in Malleshwaram has legendary butter dosas — expect long queues on weekends",
+        "Darshinis (self-service restaurants) offer the best value for South Indian breakfast",
+        "Vidyarthi Bhavan in Basavanagudi is a century-old institution for crispy dosas",
+        "Try 'military hotels' for authentic non-veg Karnataka cuisine — the name is misleading, they're just restaurants",
+        "Filter coffee here is serious business — always order 'by two' to share a full tumbler"
+      ]
+    }
+  },
+  {
+    "name": "Agra",
+    "slug": "agra",
+    "state": "Uttar Pradesh",
+    "description": "Beyond the Taj Mahal, Agra is a hidden food gem famous for its Mughlai heritage, legendary petha, and rich street food culture. The city's cuisine carries echoes of the Mughal royal kitchens with its kebabs, biryanis, and uniquely sweet delicacies.",
+    "heroImage": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1200",
+    "thumbnail": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600",
+    "cheatsheet": {
+      "mustTryDishes": ["Petha", "Bedai Aloo", "Mughlai Parantha", "Dal Moth", "Jalebi", "Chaat", "Dalmoth Namkeen", "Tandoori Chicken"],
+      "foodStreets": [
+        {
+          "name": "Sadar Bazaar",
+          "description": "The main market area with heritage sweet shops and street food vendors.",
+          "famousFor": ["Petha", "Bedai", "Chaat", "Namkeen"]
+        },
+        {
+          "name": "Kinari Bazaar",
+          "description": "Near Jama Masjid, known for Mughlai non-veg delicacies.",
+          "famousFor": ["Kebabs", "Biryani", "Mughlai Parantha", "Nihari"]
+        },
+        {
+          "name": "Tajganj",
+          "description": "The area around Taj Mahal with rooftop cafes and local eateries.",
+          "famousFor": ["Rooftop Dining", "Lassi", "Parantha", "Mughlai"]
+        }
+      ],
+      "tips": [
+        "Panchhi Petha is the most famous petha shop — try the Angoori and Paan variants",
+        "Bedai-aloo is Agra's breakfast staple — best found at small roadside stalls near Sadar Bazaar",
+        "Dal Moth (spicy lentil snack) from Agra makes the perfect take-home souvenir",
+        "Deviram Sweets near Taj Mahal has been serving since 1912 — their jalebi is exceptional",
+        "Visit the rooftop restaurants in Tajganj for food with a Taj Mahal view at sunset"
+      ]
+    }
+  },
+  {
+    "name": "Hyderabad",
+    "slug": "hyderabad",
+    "state": "Telangana",
+    "description": "Hyderabad is the undisputed biryani capital of India, but its food legacy runs far deeper — from the Nizam's royal Haleem to crispy Irani chai-osmania biscuit combos, fiery Mirchi ka Salan, and double ka meetha. Every meal here is a celebration of Deccani flavors.",
+    "heroImage": "https://images.unsplash.com/photo-1572445271230-a78b5e6d1d5c?w=1200",
+    "thumbnail": "https://images.unsplash.com/photo-1572445271230-a78b5e6d1d5c?w=600",
+    "cheatsheet": {
+      "mustTryDishes": ["Hyderabadi Biryani", "Haleem", "Mirchi Ka Salan", "Irani Chai", "Double Ka Meetha", "Osmania Biscuit", "Nihari", "Lukhmi"],
+      "foodStreets": [
+        {
+          "name": "Charminar Area",
+          "description": "The old city's food paradise with centuries-old eateries and bustling street food.",
+          "famousFor": ["Biryani", "Haleem", "Kebabs", "Irani Chai"]
+        },
+        {
+          "name": "Madina Market",
+          "description": "Busy market near Charminar known for late-night food and Ramadan specials.",
+          "famousFor": ["Paya", "Nihari", "Lukhmi", "Sherbet"]
+        },
+        {
+          "name": "Paradise Circle",
+          "description": "The iconic area that's home to Hyderabad's most famous biryani restaurant.",
+          "famousFor": ["Paradise Biryani", "Kebabs", "Rumali Roti", "Qubani Ka Meetha"]
+        }
+      ],
+      "tips": [
+        "Hyderabadi Biryani is always served with Mirchi Ka Salan and Raita — don't skip either",
+        "Haleem is seasonal during Ramadan but some places serve it year-round",
+        "Irani cafes serve chai with Osmania biscuits — dip the biscuit for the authentic experience",
+        "Paradise, Bawarchi, and Cafe Bahar all claim to have the best biryani — try all three and decide",
+        "Old city food is best explored in the evening — many shops open only after 5 PM"
+      ]
+    }
+  }
+]

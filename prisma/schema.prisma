@@ -1,0 +1,197 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id              String    @id @default(auto()) @map("_id") @db.ObjectId
+  name            String?
+  email           String    @unique
+  emailVerified   DateTime?
+  image           String?
+  hashedPassword  String?
+  bio             String?
+  role            UserRole  @default(TOURIST)
+  homeCityId      String?   @db.ObjectId
+  homeCity        City?     @relation(fields: [homeCityId], references: [id])
+  isLocalVerified Boolean   @default(false)
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  accounts     Account[]
+  reviews      Review[]
+  helpfulVotes HelpfulVote[]
+}
+
+model Account {
+  id                String  @id @default(auto()) @map("_id") @db.ObjectId
+  userId            String  @db.ObjectId
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model City {
+  id          String  @id @default(auto()) @map("_id") @db.ObjectId
+  name        String
+  slug        String  @unique
+  state       String
+  description String
+  heroImage   String
+  thumbnail   String
+  cheatsheet  CityCheatsheet?
+
+  restaurants Restaurant[]
+  users       User[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+type CityCheatsheet {
+  mustTryDishes String[]
+  foodStreets   FoodStreet[]
+  tips          String[]
+}
+
+type FoodStreet {
+  name        String
+  description String
+  famousFor   String[]
+}
+
+model Restaurant {
+  id           String   @id @default(auto()) @map("_id") @db.ObjectId
+  name         String
+  slug         String
+  cityId       String   @db.ObjectId
+  city         City     @relation(fields: [cityId], references: [id])
+  neighborhood String
+  address      String
+  location     Location
+  cuisineType  String[]
+  priceRange   PriceRange
+  tags         String[]
+  images       String[]
+  avgRating    Float    @default(0)
+  reviewCount  Int      @default(0)
+
+  dishes  Dish[]
+  reviews Review[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([slug, cityId])
+}
+
+type Location {
+  lat Float
+  lng Float
+}
+
+model Dish {
+  id           String   @id @default(auto()) @map("_id") @db.ObjectId
+  name         String
+  slug         String
+  restaurantId String   @db.ObjectId
+  restaurant   Restaurant @relation(fields: [restaurantId], references: [id])
+  description  String
+  category     DishCategory
+  price        Float
+  isVegetarian Boolean  @default(false)
+  spiceLevel   SpiceLevel
+  pronunciation String?
+  localName    String?
+  seasonalTags String[]
+  images       String[]
+  avgRating    Float    @default(0)
+  reviewCount  Int      @default(0)
+
+  reviews Review[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([slug, restaurantId])
+}
+
+model Review {
+  id            String   @id @default(auto()) @map("_id") @db.ObjectId
+  userId        String   @db.ObjectId
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  dishId        String?  @db.ObjectId
+  dish          Dish?    @relation(fields: [dishId], references: [id])
+  restaurantId  String   @db.ObjectId
+  restaurant    Restaurant @relation(fields: [restaurantId], references: [id])
+  rating        Int
+  body          String
+  tags          String[]
+  isLocalReview Boolean  @default(false)
+  helpfulCount  Int      @default(0)
+
+  helpfulVotes HelpfulVote[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model HelpfulVote {
+  id       String @id @default(auto()) @map("_id") @db.ObjectId
+  userId   String @db.ObjectId
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  reviewId String @db.ObjectId
+  review   Review @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+
+  @@unique([userId, reviewId])
+}
+
+enum UserRole {
+  LOCAL
+  TOURIST
+  ADMIN
+}
+
+enum PriceRange {
+  BUDGET
+  MODERATE
+  PREMIUM
+  LUXURY
+}
+
+enum DishCategory {
+  APPETIZER
+  MAIN_COURSE
+  STREET_FOOD
+  DESSERT
+  BEVERAGE
+  SNACK
+  BREAD
+  BIRYANI
+  THALI
+  CHAAT
+}
+
+enum SpiceLevel {
+  MILD
+  MEDIUM
+  HOT
+  VERY_HOT
+}
